@@ -141,4 +141,4 @@ T01 to T03 are the cases in the supplied template. T04 to T06 are extra. The sup
 - [x] At least three validation cases with expected, observed and evidence
 - [x] No passwords, keys, personal or confidential data
 - [x] Test logs are readable and sample data is labelled synthetic
-- [ ] Repository or shared link works (do this when submitting)
+- [x] Repository or shared link works (do this when submitting)
