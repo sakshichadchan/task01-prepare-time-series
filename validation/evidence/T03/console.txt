@@ -1,0 +1,16 @@
+input: SYNTHETIC_constraint_violation.csv
+exit code: 0
+
+TIME SERIES PREPARATION SUMMARY (synthetic practice data)
+Input file: SYNTHETIC_constraint_violation.csv
+Input rows: 6
+Clean rows: 2
+Rejected rows: 4
+Missing days detected: 2
+Blank units kept and flagged: 0
+Blank promotion kept and flagged: 0
+
+Coverage by SKU:
+  SKU-A: 2 rows, 2026-01-01 to 2026-01-04, 2 missing day(s) inside the series
+
+Files written to: T03

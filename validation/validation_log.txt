@@ -1,0 +1,33 @@
+VALIDATION LOG (test files are synthetic)
+
+T01 Normal input: PASS
+  expected: 160 clean rows; sorted=True; original values unchanged=True; gaps=0; rejected=0
+  observed: 160 clean rows; sorted=True; original values unchanged=True; gaps=0; rejected=0
+  evidence: validation/evidence/T01/clean_series.csv
+
+T02 Missing or empty input: PASS
+  expected: blank units kept and flagged: 2026-01-02; blank promotion kept and flagged: 2026-01-03; rejected: date is missing, sku is missing
+  observed: blank units kept and flagged: 2026-01-02; blank promotion kept and flagged: 2026-01-03; rejected: date is missing, sku is missing
+  evidence: validation/evidence/T02/clean_series.csv
+
+T03 Constraint violation: PASS
+  expected: 2 clean rows; rejected 4 -> row 3: units must be a whole number of 0 or more; row 4: promotion must be 0 or 1; row 5: date is not a valid YYYY-MM-DD date; row 7: duplicate date for this sku (first record kept)
+  observed: 2 clean rows; rejected 4 -> row 3: units must be a whole number of 0 or more; row 4: promotion must be 0 or 1; row 5: date is not a valid YYYY-MM-DD date; row 7: duplicate date for this sku (first record kept)
+  evidence: validation/evidence/T03/rejected_rows.csv
+
+T04 Completely empty file: PASS
+  expected: exit code 1; INPUT ERROR: Input file is empty: no header row found; clean series written=False
+  observed: exit code 1; INPUT ERROR: Input file is empty: no header row found; clean series written=False
+  evidence: validation/evidence/T04/console.txt
+
+T05 Unsorted input with known gaps: PASS
+  expected: sorted=True; 3 missing days -> SKU-A 2026-01-03 detected on 2026-01-05; SKU-A 2026-01-04 detected on 2026-01-05; SKU-B 2026-01-02 detected on 2026-01-03
+  observed: sorted=True; 3 missing days -> SKU-A 2026-01-03 detected on 2026-01-05; SKU-A 2026-01-04 detected on 2026-01-05; SKU-B 2026-01-02 detected on 2026-01-03
+  evidence: validation/evidence/T05/gap_report.csv
+
+T06 No future values used: PASS
+  expected: 59 cutoff dates checked; 0 differences
+  observed: 59 cutoff dates checked; 0 differences
+  evidence: validation/evidence/T06/cutoff_checks.txt
+
+6 of 6 cases passed

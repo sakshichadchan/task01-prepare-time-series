@@ -1,0 +1,11 @@
+TIME SERIES PREPARATION SUMMARY (synthetic practice data)
+Input file: SYNTHETIC_missing_values.csv
+Input rows: 5
+Clean rows: 3
+Rejected rows: 2
+Missing days detected: 0
+Blank units kept and flagged: 1
+Blank promotion kept and flagged: 1
+
+Coverage by SKU:
+  SKU-A: 3 rows, 2026-01-01 to 2026-01-03, 0 missing day(s) inside the series

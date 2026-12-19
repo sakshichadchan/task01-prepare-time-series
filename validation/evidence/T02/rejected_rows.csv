@@ -1,0 +1,3 @@
+source_row,date,sku,units,promotion,reason
+5,,SKU-A,13,0,date is missing
+6,2026-01-04,,14,0,sku is missing

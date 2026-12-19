@@ -1,0 +1,16 @@
+TIME SERIES PREPARATION SUMMARY (synthetic practice data)
+Input file: SYNTHETIC_gaps_unsorted.csv
+Input rows: 6
+Clean rows: 6
+Rejected rows: 0
+Missing days detected: 3
+Blank units kept and flagged: 0
+Blank promotion kept and flagged: 0
+
+Coverage by SKU:
+  SKU-A: 3 rows, 2026-01-01 to 2026-01-05, 2 missing day(s) inside the series
+  SKU-B: 3 rows, 2026-01-01 to 2026-01-04, 1 missing day(s) inside the series
+
+Series that end early (information only, not counted as gaps,
+because no later record of that SKU exists to confirm a gap):
+  SKU-B ends on 2026-01-04, before the last date in the file (2026-01-05).

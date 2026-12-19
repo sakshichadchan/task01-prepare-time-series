@@ -1,0 +1,4 @@
+sku,missing_date,detected_on,previous_date,cause
+SKU-A,2026-01-03,2026-01-05,2026-01-02,no record in input
+SKU-A,2026-01-04,2026-01-05,2026-01-02,no record in input
+SKU-B,2026-01-02,2026-01-03,2026-01-01,no record in input

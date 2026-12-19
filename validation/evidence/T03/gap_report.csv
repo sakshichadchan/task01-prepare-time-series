@@ -1,0 +1,3 @@
+sku,missing_date,detected_on,previous_date,cause
+SKU-A,2026-01-02,2026-01-04,2026-01-01,record rejected
+SKU-A,2026-01-03,2026-01-04,2026-01-01,record rejected

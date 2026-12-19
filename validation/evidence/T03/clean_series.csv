@@ -1,0 +1,3 @@
+date,sku,units,promotion,previous_date,days_since_previous,missing_days_before,gap_flag,units_missing,promotion_missing
+2026-01-01,SKU-A,10,0,,,0,0,0,0
+2026-01-04,SKU-A,14,1,2026-01-01,3,2,1,0,0

@@ -1,0 +1,23 @@
+input: practice-data.csv
+exit code: 0
+
+TIME SERIES PREPARATION SUMMARY (synthetic practice data)
+Input file: practice-data-working-copy.csv
+Input rows: 160
+Clean rows: 160
+Rejected rows: 0
+Missing days detected: 0
+Blank units kept and flagged: 0
+Blank promotion kept and flagged: 0
+
+Coverage by SKU:
+  SKU-01: 54 rows, 2026-01-01 to 2026-02-23, 0 missing day(s) inside the series
+  SKU-02: 53 rows, 2026-01-01 to 2026-02-22, 0 missing day(s) inside the series
+  SKU-03: 53 rows, 2026-01-01 to 2026-02-22, 0 missing day(s) inside the series
+
+Series that end early (information only, not counted as gaps,
+because no later record of that SKU exists to confirm a gap):
+  SKU-02 ends on 2026-02-22, before the last date in the file (2026-02-23).
+  SKU-03 ends on 2026-02-22, before the last date in the file (2026-02-23).
+
+Files written to: T01

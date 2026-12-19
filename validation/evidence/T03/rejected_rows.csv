@@ -1,0 +1,5 @@
+source_row,date,sku,units,promotion,reason
+3,2026-01-02,SKU-A,-5,0,units must be a whole number of 0 or more
+4,2026-01-03,SKU-A,12,2,promotion must be 0 or 1
+5,2026-02-30,SKU-A,13,0,date is not a valid YYYY-MM-DD date
+7,2026-01-04,SKU-A,15,0,duplicate date for this sku (first record kept)

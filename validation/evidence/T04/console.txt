@@ -1,0 +1,4 @@
+input: SYNTHETIC_empty.csv
+exit code: 1
+
+INPUT ERROR: Input file is empty: no header row found
